@@ -1,0 +1,52 @@
+{
+  "name": "file-upload-to-local-workspace",
+  "version": "2.1.0",
+  "description": "通过网页上传文件到 OpenClaw workspace，智能认证适配，跨平台支持，文件列表管理",
+  "author": "OpenClaw Community",
+  "license": "MIT",
+  "homepage": "https://github.com/openclaw/file-upload-to-local-workspace#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/openclaw/file-upload-to-local-workspace.git"
+  },
+  "bugs": {
+    "url": "https://github.com/openclaw/file-upload-to-local-workspace/issues"
+  },
+  "keywords": [
+    "upload",
+    "file",
+    "workspace",
+    "web-ui",
+    "openclaw",
+    "skill"
+  ],
+  "main": "src/upload-server.js",
+  "scripts": {
+    "start": "node src/upload-server.js",
+    "install": "./install.sh",
+    "uninstall": "./uninstall.sh",
+    "test": "echo \"No tests specified\" && exit 0"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "os": [
+    "win32",
+    "linux",
+    "darwin"
+  ],
+  "config": {
+    "defaultPort": 15170,
+    "defaultWorkspace": "~/.openclaw/workspace"
+  },
+  "permissions": {
+    "exec": ["node"],
+    "network": ["listen"],
+    "filesystem": ["write:workspace"]
+  },
+  "dependencies": {},
+  "devDependencies": {},
+  "peerDependencies": {
+    "openclaw": ">=2026.1.0"
+  }
+}
